@@ -1,4 +1,4 @@
-package porhogo
+package pollardgo
 
 import "math/big"
 
